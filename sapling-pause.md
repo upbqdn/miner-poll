@@ -54,6 +54,11 @@ miner_memo = "zpoll:sapling-pause:1/"
 
 ## Tally
 
-The tally will appear at <https://miner-poll.zfnd.org/>. Ballots are in the block chain, so anyone can count them. The command that computes the tally from a Zebra node will be added here.
+The tally will appear at <https://miner-poll.zfnd.org/>. Ballots are in the block chain, so anyone can count them. To compute the tally yourself, run this against a synced `zebrad`, version 8.0.0 or later:
+
+```
+cargo install --locked --git https://github.com/ZcashFoundation/zebra --rev ed465c83df7c344c458f72ef512a73cb045895b0 zebra-utils --bin miner-poll
+miner-poll tally --election sapling-pause --options 3 --network mainnet --start 3722500 --end 3753600
+```
 
 The tally is final once the block at the Voting End Height has 100 confirmations, at block 3,753,699 (estimated 2027-01-06 00:37 UTC).
