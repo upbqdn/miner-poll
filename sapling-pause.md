@@ -1,6 +1,6 @@
-# Sapling Pause Miner Sentiment Poll
+# Miner Poll on Pausing Sapling Withdrawals
 
-This poll records the position of Zcash miners on the question of the [ZCAP poll on the Sapling pause](https://zfnd.org/the-sapling-pause-poll/). Like the [NU7.1 pilot](https://hackmd.io/@upbqdn/nu7-1-miner-poll), it follows [this revision](https://github.com/zcash/zips/blob/f0ef61170599fbec2f5f9dfd0d35da6980cc431b/zips/draft-marek-miner-sentiment-polling.md) of the draft ZIP Miner Sentiment Polling for every rule not stated here, except its notice periods: the ZCAP poll opened on December 23.
+This poll asks Zcash miners the same question as the [ZCAP poll on pausing Sapling withdrawals](https://zfnd.org/the-sapling-pause-poll/). Like the [NU7.1 pilot](https://hackmd.io/@upbqdn/nu7-1-miner-poll), it follows [this revision](https://github.com/zcash/zips/blob/f0ef61170599fbec2f5f9dfd0d35da6980cc431b/zips/draft-marek-miner-sentiment-polling.md) of the draft ZIP Miner Sentiment Polling for every rule not stated here, except its notice periods: the ZCAP poll opened on December 23.
 
 ## Poll Definition
 

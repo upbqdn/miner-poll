@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tallies the Sapling pause miner poll with `miner-poll`, and renders it as a page.
+"""Tallies the miner poll on pausing Sapling withdrawals with `miner-poll`, and renders it as a page.
 
 Writes index.html and result.json to --out. Run it from a timer. If the tally fails, the last page
 stays; once this poll's result is final, further runs do nothing.
@@ -128,11 +128,12 @@ def render(results, now):
 
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-{refresh}<title>Sapling pause miner poll</title>
+{refresh}<title>Miner poll on pausing Sapling withdrawals</title>
 <style>{STYLE}</style></head><body><main>
-<h1>Sapling pause miner poll</h1>
-<p>Zcash miners answer the question of the <a href="https://zfnd.org/the-sapling-pause-poll/">ZCAP poll on the Sapling
-pause</a> with a ballot in their coinbase data. Each Mainnet block from {START:,} to {END:,} counts once.
+<h1>Miner poll on pausing Sapling withdrawals</h1>
+<p>Should Sapling withdrawals be paused on January 12th, 2027? Zcash miners answer the same question as the
+<a href="https://zfnd.org/the-sapling-pause-poll/">ZCAP poll</a>, with a ballot in the coinbase data of the blocks they
+mine. Each Mainnet block from {START:,} to {END:,} counts once.
 <a href="https://github.com/upbqdn/miner-poll/blob/main/sapling-pause.md">Poll details</a> ·
 <a href="https://upbqdn.github.io/miner-poll/">Ballot builder</a></p>
 <div class="tiles">{tiles}</div>
