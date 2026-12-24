@@ -140,7 +140,7 @@ pause</a> with a ballot in their coinbase data. Each Mainnet block from {START:,
 <footer><p>Updated {now:%Y-%m-%d %H:%M} UTC{through}. Each block is read by <code>miner-poll</code> from Zebra's
 <code>zebra-utils</code> on a Zebra node. To reproduce the result, run this against a synced <code>zebrad</code>:</p>
 <pre><code>{COMMAND}</code></pre>
-<p>Earlier poll: <a href="nu7-1.html">NU7.1</a></p></footer>
+<p>Earlier poll: <a href="https://upbqdn.github.io/miner-poll/tally/nu7-1.html">NU7.1</a></p></footer>
 </main></body></html>
 """
 
